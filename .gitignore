@@ -1,0 +1,11 @@
+# Ne jamais publier de clés ou d'identifiants
+id_sync
+id_sync.*
+!id_sync.pub
+*.pem
+*.key
+*.ppk
+.env
+credentials*
+# Journaux locaux
+sync.log
