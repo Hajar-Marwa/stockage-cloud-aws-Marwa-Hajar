@@ -1,0 +1,2 @@
+# VM1 (utilisateur ubuntu) : synchronisation toutes les 2 minutes
+*/2 * * * * /home/ubuntu/scripts/sync_vm2.sh

@@ -1,0 +1,2 @@
+# Remplacer <UUID> par la valeur donnée par : sudo blkid /dev/xvdf
+UUID=<UUID> /srv/storage ext4 defaults,nofail 0 2
